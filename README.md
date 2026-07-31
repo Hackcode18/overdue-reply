@@ -1,47 +1,136 @@
-# Overdue Reply — Finally send that email
+# 📬 Overdue Reply — Finally Send That Email
 
-> That email you've been ignoring? Let's fix it.
+<div align="center">
 
-A simple AI-powered web app that helps you write replies to emails you've been avoiding — without being cringe-worthy or over-apologetic.
+**That email you've been ignoring for weeks? Let's fix it in seconds.**
 
-## What it does
+[![Live App](https://img.shields.io/badge/Live%20App-AWS%20Amplify-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://main.d3nbvljcjsam0i.amplifyapp.com)
+[![Built with Groq](https://img.shields.io/badge/AI-Groq%20%7C%20Llama%203.3-F55036?style=for-the-badge)](https://console.groq.com)
+[![AWS Weekend Challenge](https://img.shields.io/badge/AWS-Weekend%20Challenge%202026-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)](https://builder.aws.com)
 
-1. Paste the email you've been ghosting
-2. Select how long you've ignored it
-3. Pick your relationship to the sender and desired tone
-4. Get a natural, human-sounding reply that acknowledges the delay gracefully
+</div>
 
-## Tech Stack
+---
 
-- **Frontend**: Vanilla HTML/CSS/JS — zero dependencies, zero build step
-- **AI**: Amazon Bedrock (Claude claude-sonnet-4-6) via Anthropic API
-- **Hosting**: AWS Amplify
+## 🤔 The Problem
 
-## AWS Services Used
+We've all been there. An email sits in your inbox for days... then weeks... then a month. The longer you wait, the harder it feels to reply. You don't know how to address the delay without being awkward or over-apologetic.
 
-- **AWS Amplify** — Hosting and continuous deployment from GitHub
-- **Amazon Bedrock** — AI text generation via the Anthropic Claude model
+**Overdue Reply solves this instantly.**
 
-## Local Development
+---
 
-Just open `index.html` in a browser. No build step required.
+## ✨ What It Does
 
-## Deploy on AWS Amplify
+Paste the email → configure your context → get a ready-to-send reply in seconds.
 
-1. Push this repo to GitHub
+| Step | What You Do |
+|------|-------------|
+| 📋 | Paste the email you've been avoiding |
+| ⏰ | Select how long you've ignored it (days → over a year) |
+| 👤 | Choose your relationship to the sender |
+| 🎭 | Pick your tone — Professional, Casual, Apologetic, Direct, or Lighthearted |
+| ✉️ | Get a natural, human-sounding reply — copy and send |
+
+---
+
+## 🖼️ Screenshots
+
+> Add your screenshots here
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+|-------|-----------|
+| 🎨 Frontend | Vanilla HTML, CSS, JavaScript — zero dependencies |
+| 🤖 AI | Groq API — Llama 3.3 70B model |
+| ☁️ Hosting | AWS Amplify |
+| 🔐 Auth | User-supplied Groq API key (never stored) |
+
+---
+
+## ☁️ AWS Services Used
+
+### AWS Amplify
+- Hosts the static site
+- Continuous deployment connected to this GitHub repo
+- Every push to `main` auto-deploys — zero manual steps
+- Free tier — no cost for this project
+
+---
+
+## 🏗️ Architecture
+
+```
+User Browser
+     │
+     ▼
+AWS Amplify (serves index.html)
+     │
+     ▼
+User pastes Groq API key + email
+     │
+     ▼
+Browser → Groq API (Llama 3.3 70B)
+     │
+     ▼
+AI-generated reply renders instantly
+     │
+     ▼
+User copies reply → sends email ✅
+```
+
+> 100% serverless. No backend. No database. Nothing to maintain.
+
+---
+
+## 🚀 Run Locally
+
+No setup required. Just open the file:
+
+```bash
+git clone https://github.com/Hackcode18/overdue-reply
+cd overdue-reply
+open index.html
+```
+
+You'll need a free Groq API key from [console.groq.com](https://console.groq.com).
+
+---
+
+## 📦 Deploy Your Own on AWS Amplify
+
+1. Fork this repo
 2. Go to [AWS Amplify Console](https://console.aws.amazon.com/amplify)
 3. Click **New App → Host web app**
-4. Connect your GitHub repo
-5. Amplify auto-detects this as a static site — no build settings needed
-6. Deploy
+4. Connect your GitHub repo → select `main` branch
+5. No build settings needed — Amplify detects it as a static site
+6. Click **Save and deploy** ✅
 
-## Project Structure
+---
+
+## 📁 Project Structure
 
 ```
 overdue-reply/
-└── index.html     # Everything lives here
+├── index.html      # Entire app lives here
+├── amplify.yml     # Amplify build config
+└── README.md
 ```
 
-## Built for
+---
 
-AWS Weekend Challenge — July 2026
+## 🏆 Built For
+
+**AWS Weekend Challenge — July 2026**
+Turn One Annoying Task Into an App
+
+📝 [Read the full article on AWS Builder Center](https://builder.aws.com/content/3HFh9IqjfTEwiPZ6ONQCMjYCqU7/weekend-annoying-task-challenge-overdue-reply-finally-send-that-email)
+
+---
+
+<div align="center">
+Made with 💜 by <strong>Shikaram Ruthika</strong>
+</div>
