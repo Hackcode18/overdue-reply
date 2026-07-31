@@ -11,6 +11,12 @@
 </div>
 
 ---
+## 🖼️ Screenshots
+
+![App Home Screen](src/Screenshot%20(54).png)
+![App In Action](src/Screenshot%20(55).png)
+![Generated Reply](src/Screenshot%20(56).png)
+
 
 ## 🤔 The Problem
 
